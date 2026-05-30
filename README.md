@@ -1,5 +1,5 @@
 # Student Attendance Management System
-## Mini Project for College Students
+## Project Description
 
 A simple PHP project for learning web development basics. Perfect for college students!
 
